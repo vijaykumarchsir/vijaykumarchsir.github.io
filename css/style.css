@@ -269,3 +269,7 @@ form.enquiry .btn{margin-top:.4rem}
 
 /* Home: two page links after the Sonnet 18 removal */
 @media (min-width:600px){.home-next ul{grid-template-columns:repeat(2,1fr)}}
+
+@media (max-width:599px){
+  body.hub-page .site-footer a{display:inline-flex;align-items:center;min-height:44px;padding:.35rem 0}
+}

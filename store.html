@@ -139,5 +139,14 @@ i.remove();
 }
 })();
 </script>
+<script>
+(function(){
+  var nav=document.querySelector('#site-footer nav ul');
+  if(!nav || nav.querySelector('a[href="free-test-hub.html"]'))return;
+  var li=document.createElement('li');
+  li.innerHTML='<a href="free-test-hub.html">Free Test Hub</a>';
+  nav.appendChild(li);
+})();
+</script>
 </body>
 </html>

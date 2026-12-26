@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test Your English Grammar &amp; Punctuation — Vijay Kumar Ch</title>
+<meta name="description" content="Grammar &amp; Usage Check for Grades 6–12: 19 topics across 4 sections, for Cambridge, IB, ICSE and CBSE.">
+<meta property="og:title" content="Test Your English Grammar &amp; Punctuation — Vijay Kumar Ch">
+<meta property="og:description" content="Grammar &amp; Usage Check for Grades 6–12: 19 topics across 4 sections, for Cambridge, IB, ICSE and CBSE.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&amp;family=Inter:wght@400;500&amp;family=Caveat:wght@500&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/tester.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body class="hub-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="wordmark" href="index.html" aria-label="Vijay Kumar Ch, home"><span class="wm-i">V</span>IJAY <span class="wm-i">K</span>UMAR <span class="wm-i">C</span>H</a>
+    <nav class="nav-top" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="writing.html">My Writings</a></li><li><a href="otw-students.html">OTW Students</a></li><li><a href="study.html">Study With Me</a></li><li><a href="store.html">The English Lantern</a></li><li><a href="free-test-hub.html" aria-current="page">Free Test Hub</a></li></ul></nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-label="Open menu"><span class="menu-toggle-lines" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<main id="main" class="wrap tester">
+
+  <!-- Stage 1: details + sections -->
+  <section id="stage-choose" class="stage" aria-labelledby="tester-title">
+    <div class="tester-head">
+      <p class="kicker">Grammar &amp; Usage Check · Grades 6–12</p>
+      <h1 id="tester-title">Test Your English Grammar &amp; Punctuation</h1>
+    </div>
+
+    <form id="details" class="details-card" novalidate autocomplete="on">
+      <div class="details-fields">
+        <div class="field"><label for="t-curriculum">Curriculum</label>
+          <select id="t-curriculum" name="curriculum" required>
+            <option value="" disabled selected>Select a curriculum</option>
+            <option>Cambridge</option>
+            <option>IB</option>
+            <option>ICSE</option>
+            <option>CBSE</option>
+            <option>Other</option>
+          </select>
+          <p class="field-note" id="other-note" hidden>Uses the Cambridge track.</p>
+        </div>
+        <div class="field"><label for="t-grade">Grade</label>
+          <select id="t-grade" name="grade" required aria-describedby="grade-msg">
+            <option value="" disabled selected>Select a grade</option>
+            <option>Grade 6</option>
+            <option>Grade 7</option>
+            <option>Grade 8</option>
+            <option>Grade 9</option>
+            <option>Grade 10</option>
+            <option>Grade 11</option>
+            <option>Grade 12</option>
+          </select>
+          <p class="field-msg" id="grade-msg" hidden>Please select your grade.</p>
+        </div>
+        <div class="field"><label for="t-name">Name</label><input id="t-name" name="name" type="text" autocomplete="name" required aria-describedby="name-msg"><p class="field-msg" id="name-msg" hidden>Please enter your name.</p></div>
+        <div class="field"><label for="t-email">Email</label><input id="t-email" name="email" type="email" autocomplete="email" required aria-describedby="email-note email-msg"><p class="field-note" id="email-note">This email address is recorded.</p><p class="field-msg" id="email-msg" hidden>Please enter a valid email address.</p></div>
+      </div>
+    </form>
+
+    <section class="sections" aria-labelledby="sections-title">
+      <div class="sections-head">
+        <h2 id="sections-title">Choose a section</h2>
+        <p class="lock-note" id="lock-note">Choose your curriculum above to unlock the sections.</p>
+      </div>
+      <div class="section-grid is-locked" id="section-grid"></div>
+      <p class="storage-note" id="storage-note" hidden>Scores cannot be saved in this browser, so they will not stay after a reload.</p>
+      <div class="reset-row" id="reset-row">
+        <button type="button" class="reset-link" id="reset-progress">Reset progress</button>
+        <span class="reset-confirm" id="reset-confirm" hidden>
+          <span>Clear all saved scores on this device?</span>
+          <button type="button" class="reset-link" id="reset-yes">Clear scores</button>
+          <button type="button" class="reset-link" id="reset-no">Keep scores</button>
+        </span>
+      </div>
+    </section>
+
+    <section class="topics" id="topics" hidden aria-labelledby="topics-title">
+      <button type="button" class="back-link" id="back-sections"><span aria-hidden="true">←</span> Back to sections</button>
+      <p class="kicker" id="topics-kicker"></p>
+      <h2 id="topics-title"></h2>
+      <p class="topics-lead">Pick one topic. The test has ten questions on that topic.</p>
+      <div class="topic-list" id="topic-list" role="radiogroup" aria-labelledby="topics-title"></div>
+      <div class="topics-actions">
+        <button type="button" class="btn" id="start-btn" disabled>Start</button>
+        <p class="start-hint" id="start-hint">Choose a topic to start.</p>
+        <p class="retake-note" id="retake-note" hidden></p>
+      </div>
+      <div class="section-report" id="topics-report" hidden>
+        <p class="report-line" id="topics-report-line"></p>
+        <button type="button" class="btn ghost pdf-btn" id="topics-pdf">Download section report (PDF)</button>
+      </div>
+    </section>
+  </section>
+
+  <!-- Stage 2: test -->
+  <section id="stage-test" class="stage test" hidden aria-labelledby="test-topic">
+    <div class="test-meta">
+      <div class="badges"><h1 class="badge" id="test-topic"></h1><span class="badge quiet" id="test-curric"></span></div>
+      <p class="q-count" id="q-count">Question 1 of 10</p>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+    <p class="q-skill" id="q-skill"></p>
+    <h2 class="q-text" id="q-text" tabindex="-1"></h2>
+    <div class="options" id="options" role="radiogroup" aria-labelledby="q-text"></div>
+    <div class="test-actions">
+      <button type="button" class="btn" id="next-btn" disabled>Next</button>
+      <p class="start-hint" id="next-hint">Choose an answer to continue.</p>
+    </div>
+  </section>
+
+  <!-- Stage 3: results -->
+  <section id="stage-results" class="stage results" hidden aria-labelledby="results-title">
+    <p class="kicker" id="results-kicker"></p>
+    <h1 class="results-title" id="results-title" tabindex="-1"></h1>
+    <div class="score-block">
+      <div class="score-row">
+        <p class="score" id="score"></p>
+        <p class="verdict" id="verdict"></p>
+      </div>
+      <p class="score-compare" id="score-compare" hidden></p>
+      <div class="next-practice" id="next-practice"></div>
+    </div>
+
+    <h2 class="results-h2">Where each question stood</h2>
+    <ol class="breakdown" id="breakdown"></ol>
+
+    <div class="section-report results-report" id="results-report" hidden>
+      <p class="report-line" id="results-report-line"></p>
+      <button type="button" class="btn pdf-btn" id="results-pdf">Download section report (PDF)</button>
+    </div>
+
+    <section class="review" id="review" aria-labelledby="review-title">
+      <h2 class="results-h2" id="review-title">Question-by-question review</h2>
+      <ol class="review-list" id="review-list"></ol>
+    </section>
+
+    <div class="share">
+      <p class="share-lead">Want to share your result and analysis?</p>
+      <label class="check"><input type="checkbox" id="share-vijay"><span>Send the score also to Vijay Kumar Ch, Sir</span></label>
+      <div class="share-actions" id="share-actions" hidden>
+        <button type="button" class="btn" id="send-btn">Send score</button>
+      </div>
+      <p class="share-done" id="share-done" hidden role="status"></p>
+    </div>
+
+    <p class="again"><button type="button" class="btn ghost" id="again-btn">Try another topic</button></p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Vijay Kumar Chennoju · English facilitator, Hyderabad</span>
+    <span><a href="mailto:vijaykumarchsir@gmail.com">vijaykumarchsir@gmail.com</a> · <a href="https://www.linkedin.com/in/vijay-kumar-chennoju-1507b2279" rel="noopener" target="_blank">LinkedIn</a> · <a href="store.html">The English Lantern</a></span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/banks/grammar-essentials/cbse.js"></script>
+<script src="js/banks/grammar-essentials/cambridge.js"></script>
+<script src="js/banks/grammar-essentials/icse.js"></script>
+<script src="js/banks/grammar-essentials/ib.js"></script>
+<script src="js/banks/sentence-craft/cbse.js"></script>
+<script src="js/banks/sentence-craft/cambridge.js"></script>
+<script src="js/banks/sentence-craft/icse.js"></script>
+<script src="js/banks/sentence-craft/ib.js"></script>
+  <script src="js/banks/accuracy-rules/cbse.js"></script>
+  <script src="js/banks/accuracy-rules/cambridge.js"></script>
+  <script src="js/banks/accuracy-rules/icse.js"></script>
+  <script src="js/banks/accuracy-rules/ib.js"></script>
+  <script src="js/banks/grammar-depth/cbse.js"></script>
+  <script src="js/banks/grammar-depth/cambridge.js"></script>
+  <script src="js/banks/grammar-depth/icse.js"></script>
+  <script src="js/banks/grammar-depth/ib.js"></script>
+<script src="js/tester.js"></script>
+</body>
+</html>
