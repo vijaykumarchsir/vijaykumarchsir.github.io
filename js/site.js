@@ -19,7 +19,7 @@
     var school=[['store.html','The English Lantern'],['free-test-hub.html','Free Test Hub'],['otw-students.html','OTW Students'],['study.html','Study With Me']];
     var items='<ul class="drawer-root">'+item('index.html','Home',!inNet&&page==='index.html')+'</ul>'
       +section('drawer-school','School Resources',school)
-      +'<div class="drawer-section" role="group" aria-labelledby="drawer-net"><p class="drawer-section-heading" id="drawer-net">UGC NET English Resources</p><ul>'+item('ugc-net/','Author Pages',inNet)+'</ul></div>';
+      +'<div class="drawer-section" role="group" aria-labelledby="drawer-net"><p class="drawer-section-heading" id="drawer-net">UGC NET English Resources</p><ul>'+item('ugc-net/','Literary Ages',inNet)+'</ul></div>';
     var backdrop=document.createElement('div');
     backdrop.className='menu-backdrop';backdrop.hidden=true;
     var drawer=document.createElement('div');
