@@ -6,7 +6,7 @@
   var toggle=document.querySelector('.menu-toggle');
   if(toggle){
     var page=location.pathname.split('/').pop()||'index.html';
-    var links=[['index.html','Home'],['teaching.html','Teaching'],['writing.html','Research &amp; Writing'],['otw-students.html','OTW Students'],['study.html','Study With Me'],['store.html','The English Lantern']];
+    var links=[['index.html','Home'],['teaching.html','Teaching'],['writing.html','My Writings'],['otw-students.html','OTW Students'],['study.html','Study With Me'],['store.html','The English Lantern']];
     var items=links.map(function(l){return '<li><a href="'+l[0]+'"'+(l[0]===page?' aria-current="page"':'')+'>'+l[1]+'</a></li>';}).join('');
     var backdrop=document.createElement('div');
     backdrop.className='menu-backdrop';backdrop.hidden=true;
