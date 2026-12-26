@@ -266,3 +266,6 @@ form.enquiry .btn{margin-top:.4rem}
 .direct-contact{display:flex;flex-wrap:wrap;gap:1.4rem 2.25rem;margin-top:clamp(2.8rem,5vw,3.8rem);padding-top:clamp(1.8rem,3vw,2.4rem);border-top:1px solid var(--rule);max-width:44rem}
 .direct-contact p{margin:0}
 .direct-contact .lbl{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:.35rem}
+
+/* Home: two page links after the Sonnet 18 removal */
+@media (min-width:600px){.home-next ul{grid-template-columns:repeat(2,1fr)}}
