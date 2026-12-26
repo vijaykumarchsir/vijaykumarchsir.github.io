@@ -18,7 +18,7 @@ if(h){
 h.innerHTML='<div class="wrap bar"><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span class="menu-toggle-lines" aria-hidden="true"></span></button><a class="identity" href="index.html"><img class="identity-photo" src="images/portrait.jpg" width="640" height="641" alt="Vijay Kumar Ch"><span class="identity-name"><span class="identity-initial">V</span>IJAY <span class="identity-initial">K</span>UMAR <span class="identity-initial">C</span>H</span></a></div>';
 }
 var f=document.getElementById('site-footer');
-if(f)f.innerHTML='<div class="wrap"><nav aria-label="Footer"><ul>'+links.map(item).join('')+'</ul></nav><p>'+sub+'</p><p><a href="mailto:vijaykumarchsir@gmail.com">vijaykumarchsir@gmail.com</a> · <a href="https://wa.me/916302479339">WhatsApp +91 63024 79339</a></p><p>&copy; '+new Date().getFullYear()+' Vijay Kumar Ch</p></div>';
+if(f)f.innerHTML='<div class="wrap"><nav aria-label="Footer"><ul>'+links.map(item).join('')+'</ul></nav><p>'+sub+'</p><p><a href="https://wa.me/916302479339">WhatsApp +91 63024 79339</a></p><p>&copy; '+new Date().getFullYear()+' Vijay Kumar Ch</p></div>';
 
 var textLinks=links.filter(function(l){return l[0]!=='book.html';});
 var bookCurrent=page==='book.html'?' aria-current="page"':'';
