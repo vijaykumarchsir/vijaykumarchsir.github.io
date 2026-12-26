@@ -101,3 +101,6 @@ body.menu-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){
 .menu-drawer,.menu-backdrop,.menu-drawer nav a{transition:none}
 }
+
+select{padding:.55rem 1.8rem .55rem .9rem;line-height:1.5}
+select option{padding:.55rem 1rem .55rem 1rem;line-height:1.7}

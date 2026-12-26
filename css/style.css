@@ -261,7 +261,8 @@ form.contact{display:grid;gap:1.1rem}
 form.enquiry{max-width:34rem;gap:1.4rem}
 form.enquiry .btn{margin-top:.4rem}
 .field select:has(option[value=""]:checked){color:var(--ink-soft)}
-.field select option{color:var(--ink)}
+select,.field select{padding:.55rem 1.8rem .55rem .9rem;line-height:1.5}
+select option,.field select option{color:var(--ink);background-color:var(--paper);padding:.55rem 1rem .55rem 1rem;line-height:1.7}
 .other-field[hidden]{display:none}
 .direct-contact{display:flex;flex-wrap:wrap;gap:1.4rem 2.25rem;margin-top:clamp(2.8rem,5vw,3.8rem);padding-top:clamp(1.8rem,3vw,2.4rem);border-top:1px solid var(--rule);max-width:44rem}
 .direct-contact p{margin:0}
