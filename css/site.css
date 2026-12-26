@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,600;1,14..32,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,600;1,14..32,400&family=Sora:wght@700&display=swap');
 :root{--ink:#1d1f24;--muted:#5a5d66;--paper:#faf6ee;--card:#fffdf8;--line:#e4dccb;--accent:#8a3b12;--focus:#1a5fb4}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.7 Inter,system-ui,sans-serif}
@@ -104,3 +104,6 @@ body.menu-open{overflow:hidden}
 
 select{padding:.55rem 1.8rem .55rem .9rem;line-height:1.5}
 select option{padding:.55rem 1rem .55rem 1rem;line-height:1.7}
+
+/* Display headers in Sora 700: wordmark (identity name) */
+.identity,.identity-name{font-family:"Sora",system-ui,sans-serif;font-weight:700;font-variation-settings:normal}

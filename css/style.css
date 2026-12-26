@@ -297,3 +297,6 @@ select option,.field select option{color:var(--ink);background-color:var(--paper
   .menu-drawer{padding-left:28px;padding-right:28px}
   .menu-drawer .drawer-section-heading{font-size:1.7rem}
 }
+
+/* Display headers in Sora 700: wordmark and the two drawer section headers */
+.wordmark,.menu-drawer .drawer-section-heading{font-family:"Sora",system-ui,sans-serif;font-weight:700;font-variation-settings:normal}
