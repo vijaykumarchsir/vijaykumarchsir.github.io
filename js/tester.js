@@ -13,7 +13,7 @@
   var STORE='guc-progress-v3';
   var PROFILE='guc-profile-v3';
   var LIVE_EMAIL=true;
-  var APPS_SCRIPT_URL='';
+  var APPS_SCRIPT_URL='https://script.google.com/macros/s/AKfycbzqzJysrQXUOxkKawAG_VLrHwPw_c8VmFE8CWgKCUnQhWGQri2I2XwNIBYqvljzT9u0dw/exec';
   var storageFailed=false;
   var currentView='choose';
   var historyReady=false;
