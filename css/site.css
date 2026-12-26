@@ -6,7 +6,7 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-optical-sizing:auto;line-heig
 h1{font-size:clamp(1.9rem,6vw,2.8rem);margin-top:.6em}
 a{color:var(--accent)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:9}
-.wrap{max-width:52rem;margin:0 auto;padding:0 1.2rem}
+.wrap{max-width:52rem;margin:0 auto;padding-inline:1.25rem}
 header{border-bottom:1px solid var(--line);background:var(--card)}
 header .wrap{max-width:64rem}
 .bar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:1rem;padding:1rem 0}
