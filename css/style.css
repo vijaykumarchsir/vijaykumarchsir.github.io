@@ -278,3 +278,22 @@ select option,.field select option{color:var(--ink);background-color:var(--paper
 @media (max-width:599px){
   .wrap,.bar{padding-inline:max(1.25rem,var(--gutter))}
 }
+
+
+/* Side drawer: grouped sections (Home, School Resources, UGC NET English) */
+.menu-drawer{display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.menu-drawer nav{width:100%}
+.menu-drawer .drawer-root{margin:0;padding:0}
+.menu-drawer .drawer-root li{border-bottom:0}
+.menu-drawer .drawer-root a{font-size:1.5rem;padding:.55rem 0 .7rem}
+.menu-drawer .drawer-section{margin-top:1.35rem;padding-top:1.15rem;border-top:1px solid var(--rule)}
+.menu-drawer .drawer-section-heading{margin:0 0 .35rem;font-family:var(--serif);font-weight:600;font-size:1.8rem;line-height:1.15;letter-spacing:-.015em;color:var(--ink);font-optical-sizing:auto}
+.menu-drawer .drawer-section ul{margin:0;padding:0 0 0 .9rem;border-left:1px solid var(--rule)}
+.menu-drawer .drawer-section li{border-bottom:0}
+.menu-drawer .drawer-section li+li{border-top:1px solid color-mix(in srgb,var(--rule) 55%,transparent)}
+.menu-drawer .drawer-section a{font-size:1.3rem;padding:.55rem 0}
+.menu-drawer .drawer-foot{margin-top:auto;padding-top:2rem}
+@media (max-width:599px){
+  .menu-drawer{padding-left:28px;padding-right:28px}
+  .menu-drawer .drawer-section-heading{font-size:1.7rem}
+}

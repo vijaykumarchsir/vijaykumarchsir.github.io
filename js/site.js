@@ -5,15 +5,27 @@
   /* ---------- Drawer ---------- */
   var toggle=document.querySelector('.menu-toggle');
   if(toggle){
-    var page=location.pathname.split('/').pop()||'index.html';
-    var links=[['index.html','Home'],['otw-students.html','OTW Students'],['study.html','Study With Me'],['store.html','The English Lantern'],['free-test-hub.html','Free Test Hub']];
-    var items=links.map(function(l){return '<li><a href="'+l[0]+'"'+(l[0]===page?' aria-current="page"':'')+'>'+l[1]+'</a></li>';}).join('');
+    var path=location.pathname;
+    var page=path.split('/').pop()||'index.html';
+    var netAt=path.indexOf('/ugc-net/');
+    var inNet=netAt!==-1||/\/ugc-net$/.test(path);
+    var depth=0;
+    if(inNet){var rest=netAt===-1?'':path.slice(netAt+9);var parts=rest.split('/').filter(Boolean);if(parts.length&&/\.[a-z0-9]+$/i.test(parts[parts.length-1]))parts.pop();depth=1+parts.length;}
+    var base='../'.repeat(depth)||'';
+    function item(href,label,current){return '<li><a href="'+base+href+'"'+(current?' aria-current="page"':'')+'>'+label+'</a></li>';}
+    function section(id,heading,links){
+      return '<div class="drawer-section" role="group" aria-labelledby="'+id+'"><p class="drawer-section-heading" id="'+id+'">'+heading+'</p><ul>'+links.map(function(l){return item(l[0],l[1],!inNet&&l[0]===page);}).join('')+'</ul></div>';
+    }
+    var school=[['store.html','The English Lantern'],['free-test-hub.html','Free Test Hub'],['otw-students.html','OTW Students'],['study.html','Study With Me']];
+    var items='<ul class="drawer-root">'+item('index.html','Home',!inNet&&page==='index.html')+'</ul>'
+      +section('drawer-school','School Resources',school)
+      +'<div class="drawer-section" role="group" aria-labelledby="drawer-net"><p class="drawer-section-heading" id="drawer-net">UGC NET English</p><ul>'+item('ugc-net/','Author Pages',inNet)+'</ul></div>';
     var backdrop=document.createElement('div');
     backdrop.className='menu-backdrop';backdrop.hidden=true;
     var drawer=document.createElement('div');
     drawer.className='menu-drawer';drawer.id='site-menu';
     drawer.setAttribute('role','dialog');drawer.setAttribute('aria-modal','true');drawer.setAttribute('aria-label','Menu');drawer.setAttribute('aria-hidden','true');
-    drawer.innerHTML='<button type="button" class="menu-close" aria-label="Close menu"><span aria-hidden="true"></span></button><nav aria-label="Main"><ul>'+items+'</ul></nav><p class="drawer-foot">Vijay Kumar Chennoju<br>English facilitator, Hyderabad</p>';
+    drawer.innerHTML='<button type="button" class="menu-close" aria-label="Close menu"><span aria-hidden="true"></span></button><nav aria-label="Main">'+items+'</nav><p class="drawer-foot">Vijay Kumar Chennoju<br>English facilitator, Hyderabad</p>';
     document.body.appendChild(backdrop);document.body.appendChild(drawer);
     toggle.setAttribute('aria-controls','site-menu');
     var closeBtn=drawer.querySelector('.menu-close');
