@@ -5,17 +5,27 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The English Lantern · by Vijay Kumar Chennoju</title>
 <meta name="description" content="Exam practice for Cambridge IGCSE First Language English (0500), March 2027 series.">
-<link rel="stylesheet" href="css/site.css?v=4">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&amp;family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,600;1,14..32,400&amp;display=swap">
-<link rel="stylesheet" href="css/lantern.css?v=4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&amp;family=Inter:wght@400;500&amp;family=Caveat:wght@500&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/store.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
-<body class="lantern-page">
+<body class="store-page">
 <a class="skip" href="#main">Skip to content</a>
-<header id="site-header"></header>
+<header class="site-header">
+  <div class="bar">
+    <a class="wordmark" href="index.html" aria-label="Vijay Kumar Ch, home"><span class="wm-i">V</span>IJAY <span class="wm-i">K</span>UMAR <span class="wm-i">C</span>H</a>
+    <nav class="nav-top" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="writing.html">My Writings</a></li><li><a href="otw-students.html">OTW Students</a></li><li><a href="study.html">Study With Me</a></li><li><a href="store.html" aria-current="page">The English Lantern</a></li><li><a href="free-test-hub.html">Free Test Hub</a></li></ul></nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-label="Open menu"><span class="menu-toggle-lines" aria-hidden="true"></span></button>
+  </div>
+</header>
+
 <main id="main">
 
-<section class="hero wrap">
-  <div class="hero-top">
+<section class="wrap store-hero">
+  <div class="store-hero-top">
     <svg class="lantern-mark" viewBox="0 0 24 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
       <circle cx="12" cy="3.5" r="2" stroke="currentColor" stroke-width="1.25"/>
       <path d="M7 9.5 12 6.5l5 3" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/>
@@ -23,13 +33,13 @@
       <path d="M12 19.5c0-2-1.8-3 0-5.2 1.8 2.2 0 3.2 0 5.2Z" fill="currentColor"/>
       <path d="M5 23.5h14M8 26.5h8" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
     </svg>
-    <p class="offer-kicker">Launch offer · ₹200 off until 31 Dec 2026</p>
+    <p class="kicker offer-kicker">Launch offer · ₹200 off until 31 Dec 2026</p>
   </div>
   <h1>The English Lantern<span class="byline">by Vijay Kumar Chennoju</span></h1>
   <p class="lead">Exam practice for Cambridge IGCSE First Language English (0500), March 2027 series.</p>
 </section>
 
-<section class="offer-band wrap">
+<section class="wrap offer-band">
   <div class="packs">
     <article class="pack">
       <p class="pack-tag" aria-hidden="true">&nbsp;</p>
@@ -57,7 +67,7 @@
   </div>
 </section>
 
-<section class="sample-band wrap">
+<section class="wrap sample-band">
   <p class="sample-note">See the format before you buy.</p>
   <div class="sample-actions">
     <a class="btn ghost" href="files/lantern-sample.pdf">Download the free 4-page sample</a>
@@ -65,7 +75,7 @@
   </div>
 </section>
 
-<section class="buy-band wrap">
+<section class="wrap buy-band">
   <h2>How to buy</h2>
   <div class="buy-grid">
     <ol class="steps">
@@ -106,46 +116,32 @@
 </section>
 
 </main>
-<footer id="site-footer"></footer>
-<script src="js/lantern-site.js?v=4"></script>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Vijay Kumar Chennoju · English facilitator, Hyderabad</span>
+    <span><a href="mailto:vijaykumarchsir@gmail.com">vijaykumarchsir@gmail.com</a> · <a href="https://www.linkedin.com/in/vijay-kumar-chennoju-1507b2279" rel="noopener" target="_blank">LinkedIn</a> · <a href="store.html">The English Lantern</a></span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
 <script>
 (function(){
-var f=document.getElementById('site-footer');
-if(f){
-f.querySelectorAll('a[href*="wa.me"],a[href*="whatsapp"],a[href*="WhatsApp"]').forEach(function(a){
-var p=a.parentNode;
-if(a.previousSibling&&a.previousSibling.nodeType===3){
-a.previousSibling.textContent=a.previousSibling.textContent.replace(/\s*·\s*$/,'');
-}
-a.remove();
-if(p)p.normalize();
-});
-}
-document.querySelectorAll('[data-copy]').forEach(function(btn){
-btn.addEventListener('click',function(){
-var t=btn.getAttribute('data-copy');
-function done(){var o=btn.getAttribute('data-label')||'Copy UPI ID';btn.textContent='Copied';setTimeout(function(){btn.textContent=o;},1600);}
-if(navigator.clipboard&&navigator.clipboard.writeText){
-navigator.clipboard.writeText(t).then(done).catch(function(){fallback(t,done);});
-}else fallback(t,done);
-});
-});
-function fallback(t,done){
-var i=document.createElement('input');
-i.value=t;i.setAttribute('readonly','');i.style.position='fixed';i.style.left='-9999px';
-document.body.appendChild(i);i.select();
-try{if(document.execCommand('copy'))done();}catch(e){}
-i.remove();
-}
-})();
-</script>
-<script>
-(function(){
-  var nav=document.querySelector('#site-footer nav ul');
-  if(!nav || nav.querySelector('a[href="free-test-hub.html"]'))return;
-  var li=document.createElement('li');
-  li.innerHTML='<a href="free-test-hub.html">Free Test Hub</a>';
-  nav.appendChild(li);
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var t=btn.getAttribute('data-copy');
+      function done(){var o=btn.getAttribute('data-label')||'Copy UPI ID';btn.textContent='Copied';setTimeout(function(){btn.textContent=o;},1600);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(t).then(done).catch(function(){fallback(t,done);});
+      }else fallback(t,done);
+    });
+  });
+  function fallback(t,done){
+    var i=document.createElement('input');
+    i.value=t;i.setAttribute('readonly','');i.style.position='fixed';i.style.left='-9999px';
+    document.body.appendChild(i);i.select();
+    try{if(document.execCommand('copy'))done();}catch(e){}
+    i.remove();
+  }
 })();
 </script>
 </body>
