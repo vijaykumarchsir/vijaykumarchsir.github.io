@@ -4,8 +4,6 @@ if(page==='lantern.html'||page==='store.html')page='store.html';
 var params=new URLSearchParams(location.search);
 var links=[
 ['store.html','The English Lantern'],['index.html','Home'],
-['resources.html','Resources'],
-['student-writings.html','My Writings for Students'],
 ['feedback.html','Student Feedback'],
 ['book.html','Book your session']
 ];
